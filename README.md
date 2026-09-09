@@ -17,12 +17,12 @@ Create Neural Network model that will have higher accuracy in predicting sample 
   - Fusion Model (Based on classification from three previous models)
 
 ## Available data
-"
-1. taxonomy.txt: species-level contribution to the taxonomic profile, calculated using MetaPhlAn
-2. pathways.txt: functional profiles of the samples, calculated using HumanN.
-3. metadata.txt: contains sample names, cohort and diagnosis assignment for each sample, along with scores predicted by the existing taxonomic health indices. Note that higher scores indicate better health for Shannon entropies and GMHI, while worse disease for hiPCA.
-" ~ CAMDA 2025 Conference
-Additionaly BacDive tool was used to extract additional metadata describing bacterial properties for each taxonomic identifier. Results were saved in bacdive_metadata.csv
+According to description available on CAMDA 2025 Conference website: 
+1. <b>taxonomy.txt:</b> species-level contribution to the taxonomic profile, calculated using MetaPhlAn
+2. <b>pathways.txt:</b> functional profiles of the samples, calculated using HumanN.
+3. <b>metadata.txt:</b> contains sample names, cohort and diagnosis assignment for each sample, along with scores predicted by the existing taxonomic health indices. Note that higher scores indicate better health for Shannon entropies and GMHI, while worse disease for hiPCA.
+<br>
+4. Additionaly BacDive tool was used to extract additional metadata describing bacterial properties for each taxonomic identifier. Results were saved in <b>bacdive_metadata.csv</b>
 
 ## Repository contents
 ```text
