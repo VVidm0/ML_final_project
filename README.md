@@ -1,4 +1,4 @@
-# Health Index Based on Gut Microbiome Composition
+# The Gut Microbiome-based Health Index
 >[!NOTE]
 >Idea for this project was based on one of the data analysis contest challenges made public by CAMDA 2025 Conference.
 
