@@ -1,1 +1,42 @@
-# ML_final_project
+# Health Index Based on Gut Microbiome Composition
+>[!NOTE]
+>Idea for this project was based on one of the data analysis contest challenges made public by CAMDA 2025 Conference.
+
+## Main goal
+Create Neural Network model that will have higher accuracy in predicting sample categories, then existing health indexes. Models will be tested on two sets of categories: 
+- Binary categories (1 - healthy, 0 - unhealthy)
+- 37 categories based on detected diseases (including their coexistance)
+
+## Workflow
+1. Analysis of given data (explained variance ratio, PCA2 plot)
+2. Analysis of existing health indexes and their ability to differentiate categories
+3. Creation, training and validation of four main NN classification models:
+  - Index Model (Based on existing health indexes)
+  - Tax-Path Model (Based on taxonomic and functional data for each sample)
+  - Bacterial Metadata Model (Based on embeddings derived from BacDive metadata)
+  - Fusion Model (Based on classification from three previous models)
+
+## Available data
+"
+1. taxonomy.txt: species-level contribution to the taxonomic profile, calculated using MetaPhlAn
+2. pathways.txt: functional profiles of the samples, calculated using HumanN.
+3. metadata.txt: contains sample names, cohort and diagnosis assignment for each sample, along with scores predicted by the existing taxonomic health indices. Note that higher scores indicate better health for Shannon entropies and GMHI, while worse disease for hiPCA.
+" ~ CAMDA 2025 Conference
+Additionaly BacDive tool was used to extract additional metadata describing bacterial properties for each taxonomic identifier. Results were saved in bacdive_metadata.csv
+
+## Repository contents
+```text
+ML_final_project/
+|
+|--- data/
+|    |--- bacdive_metadata.csv
+|    |--- metadata.txt
+|    |--- pathways.txt
+|    |--- taxa.txt
+|
+|--- plots/     #All PNG files generated during models training and validation
+|
+|--- bacdive.ipynb  #Script containing usage of BacDive tool
+|--- main_pipeline.ipynb #Script with data analysis, training and validation of created NN models
+|--- README.md
+```
