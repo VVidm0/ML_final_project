@@ -1,11 +1,13 @@
 # The Gut Microbiome-based Health Index
 >[!NOTE]
->Idea for this project was based on one of the data analysis contest challenges made public by CAMDA 2025 Conference.
+>This entire project was conducted as a course project at machine learning course.
+>Idea was based on one of the data analysis contest challenges made public by CAMDA 2025 Conference.
 
 ## Main goal
 Create Neural Network model that will have higher accuracy in predicting sample categories, then existing health indexes. Models will be tested on two sets of categories: 
 - Binary categories (1 - healthy, 0 - unhealthy)
 - 37 categories based on detected diseases (including their coexistance)
+Whole project will be written in Python using libraries written down in requirements.yml file.
 
 ## Workflow
 1. Analysis of given data (explained variance ratio, PCA2 plot)
@@ -37,5 +39,6 @@ ML_final_project/
 |
 |--- bacdive.ipynb  #Script containing usage of BacDive tool
 |--- main_pipeline.ipynb #Script with data analysis, training and validation of created NN models
+|--- requirements.yml
 |--- README.md
 ```
