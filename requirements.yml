@@ -1,0 +1,19 @@
+name: gut-health-index
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - pytorch
+  - tqdm
+  - biopython
+  - pip
+  - pip:
+      - imbalanced-learn
+      - bacdive
