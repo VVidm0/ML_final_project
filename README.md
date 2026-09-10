@@ -27,7 +27,7 @@ According to description available on CAMDA 2025 Conference website:
 
 ## Repository contents
 ```text
-ML_final_project/
+Gut_health_index/
 |
 |--- data/
 |    |--- bacdive_metadata.csv
